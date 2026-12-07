@@ -2,10 +2,11 @@
  
 [Death's Door]([https://www.deathsdoor.game/](https://store.steampowered.com/app/894020/Deaths_Door/?l=koreana))(Acid Nerve, 2021)의 전투와 레벨 구성을 언리얼 엔진 5.7로 따라 만들어 본 모작 프로젝트입니다.
 학습과 포트폴리오 목적으로 만들었고, 원작 및 개발사와는 관계가 없습니다.
- 
-<!-- 플레이 영상이나 GIF가 있으면 여기에 넣기 -->
-<!-- ![gameplay](docs/gameplay.gif) -->
- 
+
+
+https://github.com/user-attachments/assets/a7490316-aa89-43c1-b2d2-1214462edc4e
+
+
 ## 개요
  
 | 항목 | 내용 |
