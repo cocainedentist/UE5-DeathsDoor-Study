@@ -1,6 +1,6 @@
 # UE5 Death's Door Study
  
-[Death's Door](https://www.deathsdoor.game/)(Acid Nerve, 2021)의 전투와 레벨 구성을 언리얼 엔진 5.7로 따라 만들어 본 모작 프로젝트입니다.
+[Death's Door]([https://www.deathsdoor.game/](https://store.steampowered.com/app/894020/Deaths_Door/?l=koreana))(Acid Nerve, 2021)의 전투와 레벨 구성을 언리얼 엔진 5.7로 따라 만들어 본 모작 프로젝트입니다.
 학습과 포트폴리오 목적으로 만들었고, 원작 및 개발사와는 관계가 없습니다.
  
 <!-- 플레이 영상이나 GIF가 있으면 여기에 넣기 -->
@@ -11,7 +11,7 @@
 | 항목 | 내용 |
 | --- | --- |
 | 엔진 | Unreal Engine 5.7 |
-| 구현 방식 | Blueprint |
+| 구현 방식 | C++ / Blueprint |
 | 장르 | 탑다운 액션 |
 | 인원 | 1인 |
  
@@ -20,11 +20,11 @@
 | 입력 | 동작 |
 | --- | --- |
 | WASD | 이동 |
-| 마우스 왼쪽 | 공격 |
-| 마우스 오른쪽 | 활 조준 / 발사 |
-| Shift | 강공격 |
+| MLB | 공격 |
+| MRB | 활 조준 / 발사 |
+| MMB | 강공격 |
 | Space | 구르기 |
-| 마우스 휠 클릭 | 멀리 보기 |
+| L Shift | 멀리 보기 |
  
 ## 구현 내용
  
@@ -39,16 +39,6 @@
   - 화살 개수가 정해져 있고 UI 슬롯으로 남은 개수를 표시
 - **무기 데이터**: 무기 정보는 구조체(`Structure_WeaponInfo`)와 데이터 테이블(`DT_WeaponData`)로 관리
 - **타격감**: 공격 적중 시 카메라 셰이크, 일반/강공격 Niagara 이펙트를 따로 적용
- 
-### 적 AI (Guard)
- 
-- **Behavior Tree + Blackboard**로 구성 (`BT_Guard`, `BB_Guard`)
-- 상태는 `E_GuardState`로 관리하고, 플레이어와의 거리에 따라 추적과 공격을 전환
-- 직접 만든 노드
-  - Service: `BTS_CheckDistance`, `BTS_SetBlackboardKey`
-  - Task: `BTT_Attack`, `BTT_FaceTarget`, `BTT_Focus`
-- 공격 패턴 3종 중 랜덤 선택(`RandomAttackIndex`)과 공격 쿨다운(`IsAttackCooldown`)
-- 시전 동작, 사망 애니메이션 포함
  
 ### 레벨 / 기믹
  
@@ -90,9 +80,9 @@ git clone https://github.com/cocainedentist/UE5-DeathsDoor-Study.git
 ## 사용한 에셋
  
 <!-- 각 에셋의 실제 출처로 바꾸기 -->
-- 캐릭터 모델 (Hero, Guard): 출처 기입
-- 파티클 버스트 이펙트: 출처 기입
-- 지형 머티리얼 (TopDownLandscapeMaterial): 출처 기입
+- 캐릭터 모델 (Hero, Guard): Fab
+- 파티클 버스트 이펙트: Fab
+- 지형 머티리얼 (TopDownLandscapeMaterial): Fab
  
 ## 참고
  
